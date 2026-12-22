@@ -6,6 +6,8 @@ KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，A
 | --- | --- | --- | --- |
 | [浮匣 FloatBox](#floatbox) | Android | 1.5.4 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/floatbox-1.5.4) |
 | [App 圖鑑](#appdex) | Android | 0.4 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/appdex-0.4) |
+| [守門方塊](#guardblock) | Android | 1.1.1 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/guardblock-1.1.1) |
+| [無接觸密碼](#zhuyinvault) | Android | 1.0.0 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/zhuyinvault-1.0.0) |
 | [Instinct 瀏覽器](#instinct) | Windows、Linux | 見官網 | [qrspace.dev/browser](https://qrspace.dev/browser/) |
 | [禱告種子](#prayseed) | Android | 見 Google Play | [Google Play](https://play.google.com/store/apps/details?id=com.prayseed.prayer_seeds) |
 | [新約快問快答](#wordseeds) | Android | 見 Google Play | [Google Play](https://play.google.com/store/apps/details?id=com.wordseeds.word_seeds) |
@@ -31,6 +33,28 @@ KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，A
 - 最新版本：0.4
 - 下載：[AppDex-0.4.apk](https://github.com/xin883xin-ops/kitlab-apps/releases/download/appdex-0.4/AppDex-0.4.apk)
 - 版本紀錄：[所有 App 圖鑑版本](https://github.com/xin883xin-ops/kitlab-apps/releases?q=appdex&expanded=true)
+
+<a id="guardblock"></a>
+## 守門方塊
+
+為就寢與外宿設計的居家安全警報。開啟後將手機掛在門把上，手機一旦掉落，即自動發出警報或傳送簡訊。另有 SOS 緊急求助，隨身攜帶時用力搖動手機，即傳送簡訊或撥打預先設定的電話，螢幕關閉時同樣可以觸發。
+
+<img src="images/guardblock.jpg" alt="守門方塊 SOS 緊急求助設定畫面" width="270">
+
+- 平台：Android 8.0 以上
+- 最新版本：1.1.1
+- 下載：[GuardBlock-1.1.1.apk](https://github.com/xin883xin-ops/kitlab-apps/releases/download/guardblock-1.1.1/GuardBlock-1.1.1.apk)
+- 版本紀錄：[所有守門方塊版本](https://github.com/xin883xin-ops/kitlab-apps/releases?q=guardblock&expanded=true)
+
+<a id="zhuyinvault"></a>
+## 無接觸密碼
+
+以注音對照表組出密碼：42 個注音符號各對應一組隨機字元，表格只保存字元，口令只存在使用者心中。登入時依序查表、手動輸入，完整密碼不經剪貼簿，也不存於裝置。查表可開成懸浮小視窗，搭配任何 App 使用。
+
+- 平台：Android 8.0 以上
+- 最新版本：1.0.0
+- 下載：[ZhuyinVault-1.0.0.apk](https://github.com/xin883xin-ops/kitlab-apps/releases/download/zhuyinvault-1.0.0/ZhuyinVault-1.0.0.apk)
+- 版本紀錄：[所有無接觸密碼版本](https://github.com/xin883xin-ops/kitlab-apps/releases?q=zhuyinvault&expanded=true)
 
 <a id="instinct"></a>
 ## Instinct 瀏覽器
