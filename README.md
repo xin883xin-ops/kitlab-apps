@@ -1,13 +1,13 @@
 # KitLab 軟體下載
 
-KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，Android 安裝檔放在本頁的 [Releases](https://github.com/xin883xin-ops/kitlab-apps/releases)，每個版本都保留。
+KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，Android 安裝檔放在 [downloads](https://github.com/xin883xin-ops/kitlab-apps/tree/main/downloads) 資料夾，每個版本都保留。
 
 | 軟體 | 平台 | 最新版本 | 下載 |
 | --- | --- | --- | --- |
-| [浮匣 FloatBox](#floatbox) | Android | 1.5.4 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/floatbox-1.5.4) |
-| [App 圖鑑](#appdex) | Android | 0.4 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/appdex-0.4) |
-| [守門方塊](#guardblock) | Android | 1.1.1 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/guardblock-1.1.1) |
-| [無接觸密碼](#zhuyinvault) | Android | 1.0.0 | [APK](https://github.com/xin883xin-ops/kitlab-apps/releases/tag/zhuyinvault-1.0.0) |
+| [浮匣 FloatBox](#floatbox) | Android | 1.5.4 | [APK](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/floatbox/FloatBox-v1.5.4.apk) |
+| [App 圖鑑](#appdex) | Android | 0.4 | [APK](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/appdex/AppDex-0.4.apk) |
+| [守門方塊](#guardblock) | Android | 1.1.1 | [APK](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/guardblock/GuardBlock-1.1.1.apk) |
+| [無接觸密碼](#zhuyinvault) | Android | 1.0.0 | [APK](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/zhuyinvault/ZhuyinVault-1.0.0.apk) |
 | [Instinct 瀏覽器](#instinct) | Windows、Linux | 見官網 | [qrspace.dev/browser](https://qrspace.dev/browser/) |
 | [禱告種子](#prayseed) | Android | 見 Google Play | [Google Play](https://play.google.com/store/apps/details?id=com.prayseed.prayer_seeds) |
 | [新約快問快答](#wordseeds) | Android | 見 Google Play | [Google Play](https://play.google.com/store/apps/details?id=com.wordseeds.word_seeds) |
@@ -19,8 +19,8 @@ KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，A
 
 - 平台：Android 8.0 以上
 - 最新版本：1.5.4
-- 下載：[FloatBox-v1.5.4.apk](https://github.com/xin883xin-ops/kitlab-apps/releases/download/floatbox-1.5.4/FloatBox-v1.5.4.apk)
-- 版本紀錄：[所有浮匣版本](https://github.com/xin883xin-ops/kitlab-apps/releases?q=floatbox&expanded=true)
+- 下載：[FloatBox-v1.5.4.apk](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/floatbox/FloatBox-v1.5.4.apk)
+- 版本紀錄：[所有浮匣版本](https://github.com/xin883xin-ops/kitlab-apps/tree/main/downloads/floatbox)
 
 <a id="appdex"></a>
 ## App 圖鑑
@@ -31,8 +31,8 @@ KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，A
 
 - 平台：Android 8.0 以上
 - 最新版本：0.4
-- 下載：[AppDex-0.4.apk](https://github.com/xin883xin-ops/kitlab-apps/releases/download/appdex-0.4/AppDex-0.4.apk)
-- 版本紀錄：[所有 App 圖鑑版本](https://github.com/xin883xin-ops/kitlab-apps/releases?q=appdex&expanded=true)
+- 下載：[AppDex-0.4.apk](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/appdex/AppDex-0.4.apk)
+- 版本紀錄：[所有 App 圖鑑版本](https://github.com/xin883xin-ops/kitlab-apps/tree/main/downloads/appdex)
 
 <a id="guardblock"></a>
 ## 守門方塊
@@ -43,8 +43,8 @@ KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，A
 
 - 平台：Android 8.0 以上
 - 最新版本：1.1.1
-- 下載：[GuardBlock-1.1.1.apk](https://github.com/xin883xin-ops/kitlab-apps/releases/download/guardblock-1.1.1/GuardBlock-1.1.1.apk)
-- 版本紀錄：[所有守門方塊版本](https://github.com/xin883xin-ops/kitlab-apps/releases?q=guardblock&expanded=true)
+- 下載：[GuardBlock-1.1.1.apk](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/guardblock/GuardBlock-1.1.1.apk)
+- 版本紀錄：[所有守門方塊版本](https://github.com/xin883xin-ops/kitlab-apps/tree/main/downloads/guardblock)
 
 <a id="zhuyinvault"></a>
 ## 無接觸密碼
@@ -53,8 +53,8 @@ KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，A
 
 - 平台：Android 8.0 以上
 - 最新版本：1.0.0
-- 下載：[ZhuyinVault-1.0.0.apk](https://github.com/xin883xin-ops/kitlab-apps/releases/download/zhuyinvault-1.0.0/ZhuyinVault-1.0.0.apk)
-- 版本紀錄：[所有無接觸密碼版本](https://github.com/xin883xin-ops/kitlab-apps/releases?q=zhuyinvault&expanded=true)
+- 下載：[ZhuyinVault-1.0.0.apk](https://github.com/xin883xin-ops/kitlab-apps/raw/main/downloads/zhuyinvault/ZhuyinVault-1.0.0.apk)
+- 版本紀錄：[所有無接觸密碼版本](https://github.com/xin883xin-ops/kitlab-apps/tree/main/downloads/zhuyinvault)
 
 <a id="instinct"></a>
 ## Instinct 瀏覽器
@@ -89,7 +89,7 @@ KitLab 製作的免費與共享軟體。每一款附上說明與下載位置，A
 
 ## 安裝 APK
 
-從 Releases 下載的 APK 不經過 Google Play，第一次安裝時，Android 會要求允許瀏覽器或檔案管理員安裝應用程式，允許後即可安裝。每個版本的 SHA-256 校驗碼列在該版本的說明中。
+從本頁下載的 APK 不經過 Google Play，第一次安裝時，Android 會要求允許瀏覽器或檔案管理員安裝應用程式，允許後即可安裝。各版本的 SHA-256 校驗碼列在 [SHA256SUMS.txt](https://github.com/xin883xin-ops/kitlab-apps/blob/main/downloads/SHA256SUMS.txt)。
 
 ## 授權
 
